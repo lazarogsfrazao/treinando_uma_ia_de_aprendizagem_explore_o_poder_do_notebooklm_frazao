@@ -1,0 +1,1 @@
+# treinando_uma_ia_de_aprendizagem_explore_o_poder_do_notebooklm_frazao
